@@ -11,13 +11,13 @@
 <i>Synced automatically from NeetCode, so every attempt is kept and you can see how a solution improved.</i></p>
 
 <p align="center">
-  <a href="#-problems"><b>📚 Problems</b></a> |
-  <a href="https://neetcode.io"><b>🌐 NeetCode</b></a>
+  <a href="#problems"><b>Problems</b></a> |
+  <a href="https://neetcode.io"><b>NeetCode</b></a>
 </p>
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 📚 Problems
+## Problems
 
 | Problem | Attempts |
 |---|:-:|
@@ -29,9 +29,9 @@
 | [Linked List Cycle Detection](Data%20Structures%20%26%20Algorithms/linked-list-cycle-detection) | 1 |
 | [Top K Elements In List](Data%20Structures%20%26%20Algorithms/top-k-elements-in-list) | 2 |
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🗂️ Layout
+## Layout
 
 ```text
 Data Structures & Algorithms/
